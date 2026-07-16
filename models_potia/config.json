@@ -1,0 +1,11 @@
+{
+  "model": "resnet50",
+  "img_size": 224,
+  "classes": [
+    "potia",
+    "non_potia"
+  ],
+  "best_val_acc": 88.96,
+  "test_acc_std": 88.11,
+  "test_acc_tta": 88.11
+}

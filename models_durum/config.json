@@ -1,0 +1,11 @@
+{
+  "model": "resnet50",
+  "img_size": 224,
+  "classes": [
+    "durum",
+    "normal"
+  ],
+  "best_val_acc": 95.84,
+  "test_acc_std": 95.22,
+  "test_acc_tta": 95.33
+}

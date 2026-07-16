@@ -1,0 +1,32 @@
+=================================================================
+WHEAT GRAIN — ResNet50 TRAINING REPORT
+=================================================================
+Model          : ResNet50
+IMG_SIZE       : 224
+Train samples  : 3849
+Val   samples  : 824
+Test  samples  : 824
+Phase 1 val acc: 83.98%
+Phase 2 val acc: 88.96%
+Test acc (std) : 88.11%
+Test acc (TTA) : 88.11%
+
+── Standard Evaluation ──
+              precision    recall  f1-score   support
+
+       potia       0.82      0.92      0.87       348
+   non_potia       0.93      0.86      0.89       476
+
+    accuracy                           0.88       824
+   macro avg       0.88      0.89      0.88       824
+weighted avg       0.89      0.88      0.88       824
+
+── TTA Evaluation ──
+              precision    recall  f1-score   support
+
+       potia       0.82      0.92      0.87       348
+   non_potia       0.94      0.85      0.89       476
+
+    accuracy                           0.88       824
+   macro avg       0.88      0.89      0.88       824
+weighted avg       0.89      0.88      0.88       824
